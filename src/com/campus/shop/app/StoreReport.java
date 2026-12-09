@@ -1,7 +1,10 @@
 // Lab 3 - Task 4: move this file to src/com/campus/shop/app/
+package com.campus.shop.app;
+import com.campus.shop.model.Date;
+
 public class StoreReport {
     String storeName;
-    Date saleDay;                        // OUR Date
+    com.campus.shop.model.Date saleDay;                        // OUR Date
     static int reportsPrinted = 0;
 
     StoreReport(String storeName, Date saleDay) {
